@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Цвет слова "Blog" в Header */
+.blog-text {
+    color: rgb(128, 7, 19);
+}
+
+/* Вращение логотипа при наведении */
+.logo-img {
+  transition: transform 1s ease;
+  width: 40px;
+  height: 40px;
+}
+.logo-img:hover {
+  transform: rotate(360deg);
+  cursor: pointer;
+}
+
+/* Цвет заднего фона в Main Featured Section */
+.main-bg {
+    background: rgb(128, 7, 19);
+}
+
+/* Эффекты для карточек */
+.hover-shadow:hover {
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  transition: box-shadow 0.3s ease;
+}
+
+/* Высота изображения в Main Featured Section */
+.hero-img {
+  height: 200px;
+  object-fit: cover;
+  width: 100%;
+  max-width: 300px;
+}
+
+/* Одинаковая высота изображений в блоках новостей и в сайдбар */
+.card-img-top {
+  height: 160px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.sidebar-img {
+  height: 120px;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* Fullscreen Search Overlay */
+.search-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(174, 174, 174, 0.85);
+  z-index: 1;
+  display: none;
+  padding: 20px;
+  padding-top: 50px;
+}
+
+.search-overlay.active {
+  display: flex;
+  justify-content: center;
+}
+
+/* Медиа-запросы для адаптивности */
+@media (max-width: 768px) {
+  .hero-img {
+    height: 150px;
+    max-width: 250px;
+  }
+  
+  .card-img-top {
+    height: 140px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-img {
+    height: 120px;
+    max-width: 200px;
+  }
+  
+  .card-img-top {
+    height: 120px;
+  }
+}
