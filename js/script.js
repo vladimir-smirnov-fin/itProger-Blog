@@ -1,59 +1,59 @@
-// Массив статей для подгрузки
+// Articles array for loading
 let article_1 = {
     'foto': 'https://itproger.com/img/news/1517501131.jpg',
-    'title': 'Устаревшие языки, которые уже не стоит изучать',
-    'intro': 'Есть много ЯП, которые уже отжили свое, но их все равно продолжают изучать. В этой статье мы расскажем про 5 языков, которые уже точно не стоит изучать, хотя многие до сих пор делают это.'
+    'title': 'Outdated Programming Languages That Are No Longer Worth Learning',
+    'intro': 'There are many programming languages that have already become obsolete, but people still continue to learn them. In this article, we will tell you about 5 languages that are definitely not worth learning anymore, although many still do it.'
 };
 
 let article_2 = {
     'foto': 'https://via.placeholder.com/500x300?text=Article+2',
-    'title': 'Что выбрать C++ или C#? С чего лучше начать?',
-    'intro': 'Между собой оба языка очень похожи. Статья поможет расставить всё по своим местам.'
+    'title': 'What to Choose: C++ or C#? What is Better to Start With?',
+    'intro': 'Both languages are very similar to each other. This article will help put everything in its place.'
 };
 
 let article_3 = {
     'foto': 'https://via.placeholder.com/500x300?text=Article+3',
-    'title': 'Как создать свою криптовалюту?',
-    'intro': 'Создание собственной криптовалюты это сложная задача, на которую уйдет не мало сил и времени. Мы расскажем вам общий алгоритм!'
+    'title': 'How to Create Your Own Cryptocurrency?',
+    'intro': 'Creating your own cryptocurrency is a complex task that will require a lot of effort and time. We will tell you the general algorithm!'
 };
 
 let article_4 = {
     'foto': 'https://via.placeholder.com/500x300?text=Article+4',
-    'title': 'Зачем нужен язык программирования Rust?',
-    'intro': 'Rust набирает популярность, но при этом многие до сих пор не понимают его ценности и функций. Мы расскажем про основные преимущества языка программирования Rust.'
+    'title': 'Why Do We Need the Rust Programming Language?',
+    'intro': 'Rust is gaining popularity, but many still don\'t understand its value and functions. We will tell you about the main advantages of the Rust programming language.'
 };
 
 let article_5 = {
     'foto': 'https://via.placeholder.com/500x300?text=Article+5',
-    'title': '3 логические задачи для настоящего программиста',
-    'intro': 'Компании любят проверять молодых специалистов на различные логические задачи. Мы подобрали три интересных задачи, которые заставят вас задуматься.'
+    'title': '3 Logic Puzzles for a Real Programmer',
+    'intro': 'Companies love to test young specialists with various logic puzzles. We have selected three interesting tasks that will make you think.'
 };
 
 let article_6 = {
     'foto': 'https://via.placeholder.com/500x300?text=Article+6',
-    'title': 'ТОП 10: Подборка хобби для программиста',
-    'intro': 'Мы подобрали 10 хороших хобби, чтобы можно было с удовольствием провести время вне работы, а также улучшить логические и креативные способности мозга.'
+    'title': 'TOP 10: A Selection of Hobbies for Programmers',
+    'intro': 'We have selected 10 good hobbies to enjoy time outside of work, as well as improve the logical and creative abilities of the brain.'
 };
 
 let article_7 = {
     'foto': 'https://via.placeholder.com/500x300?text=Article+7',
-    'title': 'CEO-продвижение – верный способ улучшить свой бизнес',
-    'intro': 'Продвижение сайта это сложная работа, требующая вложений как денег, так и времени. Мы расскажем про верные способы CEO-продвижения, позволяющие раскрутить сайт!'
+    'title': 'SEO Promotion - A Sure Way to Improve Your Business',
+    'intro': 'Website promotion is complex work that requires investments of both money and time. We will tell you about the right ways of SEO promotion to promote your website!'
 };
 
 let article_8 = {
     'foto': 'https://itproger.com/img/news/1516366532.jpg',
-    'title': '10 самых популярных сайтов написанных на Django', 
-    'intro': 'Django набирает популярность и многие крупные компании используют его для создания веб проектов. Мы подобрали 10 популярных сайтов, написанных на Django.'
+    'title': '10 Most Popular Websites Built with Django', 
+    'intro': 'Django is gaining popularity and many large companies use it to create web projects. We have selected 10 popular websites built with Django.'
 };
 
 let articles = [article_1, article_2, article_3, article_4, article_5, article_6, article_7, article_8];
 
-// Переменные для управления подгрузкой
+// Variables for load management
 let currentArticleIndex = 0;
-const articlesPerLoad = 4; // Сколько статей подгружать за один раз
+const articlesPerLoad = 4; // How many articles to load at once
 
-// Функция для создания HTML-разметки карточки статьи
+// Function to create HTML markup for article card
 function createArticleCard(article) {
     return `
         <div class="col-md-6">
@@ -62,25 +62,25 @@ function createArticleCard(article) {
                 <div class="card-body">
                     <h5 class="card-title">${article.title}</h5>
                     <p class="card-text">${article.intro}</p>
-                    <a href="#" class="btn btn-warning">Читать далее</a>
+                    <a href="#" class="btn btn-warning">Read More</a>
                 </div>
             </div>
         </div>
     `;
 }
 
-// Функция для подгрузки статей
+// Function to load more articles
 function loadMoreArticles() {
     const newsContainer = document.getElementById('news-container');
     const loadMoreBtn = document.getElementById('load-more-btn');
     
-    // Определяем, сколько статей осталось
+    // Determine how many articles are left
     const remainingArticles = articles.length - currentArticleIndex;
     
-    // Определяем, сколько статей загрузить в этот раз
+    // Determine how many articles to load this time
     const articlesToLoad = Math.min(articlesPerLoad, remainingArticles);
     
-    // Добавляем статьи в контейнер
+    // Add articles to container
     for (let i = 0; i < articlesToLoad; i++) {
         if (currentArticleIndex < articles.length) {
             const articleCard = createArticleCard(articles[currentArticleIndex]);
@@ -89,14 +89,13 @@ function loadMoreArticles() {
         }
     }
     
-    // Скрываем кнопку, если все статьи загружены
+    // Hide button if all articles are loaded
     if (currentArticleIndex >= articles.length) {
         loadMoreBtn.style.display = 'none';
     }
 }
 
-
-// Функции для управления полноэкранным поиском
+// Functions for managing fullscreen search
 function openSearch() {
     document.getElementById('search-overlay').classList.add('active')
     document.getElementById('searchField').style.display = 'none';
@@ -107,16 +106,16 @@ function closeSearch() {
     document.getElementById('searchField').style.display = 'block';
 }
 
-// Добавляем обработчики событий после загрузки DOM
+// Add event handlers after DOM loads
 document.addEventListener('DOMContentLoaded', function() {
     
-    // Обработчик для кнопки подгрузки статей
+    // Handler for load more articles button
     const loadMoreBtn = document.getElementById('load-more-btn');
     if (loadMoreBtn) {
         loadMoreBtn.addEventListener('click', loadMoreArticles);
     }
     
-    // Обработчики для поиска
+    // Handlers for search
     const searchTrigger = document.getElementById('search-trigger');
     const closeSearchBtn = document.getElementById('close-search');
     const searchOverlay = document.getElementById('search-overlay');
@@ -129,7 +128,7 @@ document.addEventListener('DOMContentLoaded', function() {
         closeSearchBtn.addEventListener('click', closeSearch);
     }
     
-    // Закрытие поиска по клавише ESC
+    // Close search on ESC key
     document.addEventListener('keydown', function(e) {
         if (e.key === 'Escape') {
             const searchOverlay = document.getElementById('search-overlay');
