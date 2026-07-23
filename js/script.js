@@ -12,31 +12,31 @@ let article_2 = {
 };
 
 let article_3 = {
-    'foto': 'https://via.placeholder.com/500x300?text=Article+3',
+    'foto': 'https://picsum.photos/500/300?random=1',
     'title': 'How to Create Your Own Cryptocurrency?',
     'intro': 'Creating your own cryptocurrency is a complex task that will require a lot of effort and time. We will tell you the general algorithm!'
 };
 
 let article_4 = {
-    'foto': 'https://via.placeholder.com/500x300?text=Article+4',
+    'foto': 'https://picsum.photos/500/300?random=1',
     'title': 'Why Do We Need the Rust Programming Language?',
     'intro': 'Rust is gaining popularity, but many still don\'t understand its value and functions. We will tell you about the main advantages of the Rust programming language.'
 };
 
 let article_5 = {
-    'foto': 'https://via.placeholder.com/500x300?text=Article+5',
+    'foto': 'https://picsum.photos/500/300?random=1',
     'title': '3 Logic Puzzles for a Real Programmer',
     'intro': 'Companies love to test young specialists with various logic puzzles. We have selected three interesting tasks that will make you think.'
 };
 
 let article_6 = {
-    'foto': 'https://via.placeholder.com/500x300?text=Article+6',
+    'foto': 'https://picsum.photos/500/300?random=1',
     'title': 'TOP 10: A Selection of Hobbies for Programmers',
     'intro': 'We have selected 10 good hobbies to enjoy time outside of work, as well as improve the logical and creative abilities of the brain.'
 };
 
 let article_7 = {
-    'foto': 'https://via.placeholder.com/500x300?text=Article+7',
+    'foto': 'https://picsum.photos/500/300?random=1',
     'title': 'SEO Promotion - A Sure Way to Improve Your Business',
     'intro': 'Website promotion is complex work that requires investments of both money and time. We will tell you about the right ways of SEO promotion to promote your website!'
 };
