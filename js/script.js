@@ -6,7 +6,7 @@ let article_1 = {
 };
 
 let article_2 = {
-    'foto': 'https://via.placeholder.com/500x300?text=Article+2',
+    'foto': 'https://picsum.photos/500/300?random=1',
     'title': 'What to Choose: C++ or C#? What is Better to Start With?',
     'intro': 'Both languages are very similar to each other. This article will help put everything in its place.'
 };
